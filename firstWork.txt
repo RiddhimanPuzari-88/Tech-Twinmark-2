@@ -1,0 +1,6 @@
+sohan sir developing a app, for first stage it is a web app , it is an app for indian lawyers , where every reptive tasks are automated , we will use
+automation tools such as n8n , make.com , zapier 
+for now iam sticking with make.com but i apprached them for n8n
+so in that application there will be an emergency option , in emergency situation how we will handle scrreen recording and other possible outcomes 
+what will be our approeach so that we can make it work on the app , thats my first approach 
+also iam in the team 5/6/2026
